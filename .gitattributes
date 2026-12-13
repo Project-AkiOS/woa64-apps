@@ -1,6 +1,8 @@
-*.appx binary
-*.appxbundle binary
-*.msix binary
-*.msixbundle binary
+*.appx filter=lfs diff=lfs merge=lfs -text
+*.appxbundle filter=lfs diff=lfs merge=lfs -text
+*.msix filter=lfs diff=lfs merge=lfs -text
+*.msixbundle filter=lfs diff=lfs merge=lfs -text
 *.eappx binary
 *.xml text eol=lf
+*.Appx filter=lfs diff=lfs merge=lfs -text
+*.AppxBundle filter=lfs diff=lfs merge=lfs -text

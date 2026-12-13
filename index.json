@@ -1,3 +1,1113 @@
 {
-  "files": []
+  "files": [
+    {
+      "name": "Microsoft.Advertising.Xaml",
+      "version": "10.1811.1.0",
+      "family": "Microsoft.Advertising.Xaml_8wekyb3d8bbwe",
+      "file": "Microsoft.Advertising.Xaml/10.1811.1.0/Microsoft.Advertising.Xaml_10.1811.1.0_arm__8wekyb3d8bbwe.appx",
+      "sha256": "705e34761e4d263581d6548498270a10b667cfc764acde00ec9b92c5ae771909",
+      "size": 1724168,
+      "arch": "arm",
+      "min_os": "10.0.10240.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.BingFinance",
+      "version": "4.31.11905.0",
+      "family": "Microsoft.BingFinance_8wekyb3d8bbwe",
+      "file": "Microsoft.BingFinance/4.31.11905.0/Microsoft.BingFinance_4.31.11905.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "bd39516b10c2ab164d1998a7a3ffc8202c6e6359f30ac1a37f83dc061f2401e3",
+      "size": 25336681,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Money_4.31.11905.0_ARM.appx",
+        "version": "4.31.11905.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.15063.0",
+            "10.0.17134.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.Advertising.Xaml",
+          "min_version": "10.1705.4.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.26706.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.BingNews",
+      "version": "4.31.12124.0",
+      "family": "Microsoft.BingNews_8wekyb3d8bbwe",
+      "file": "Microsoft.BingNews/4.31.12124.0/Microsoft.BingNews_4.31.12124.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "22ea72211ff815e70e563eeb442459b83c879a382566ff6b7f80a58958f75b0c",
+      "size": 25637527,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "News_4.31.12124.0_ARM.appx",
+        "version": "4.31.12124.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.15063.0",
+            "10.0.17134.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.Advertising.Xaml",
+          "min_version": "10.1705.4.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.26706.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.BingWeather",
+      "version": "4.31.11905.0",
+      "family": "Microsoft.BingWeather_8wekyb3d8bbwe",
+      "file": "Microsoft.BingWeather/4.31.11905.0/Microsoft.BingWeather_4.31.11905.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "79a1029f416c08094dcb5b59dcf7d4ae20ace71dcc1cf6f5ef18af44f511402a",
+      "size": 25803951,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Weather_4.31.11905.0_ARM.appx",
+        "version": "4.31.11905.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.15063.0",
+            "10.0.17134.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.Advertising.Xaml",
+          "min_version": "10.1705.4.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.26706.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.CommsPhone",
+      "version": "2018.721.507.1000",
+      "family": "Microsoft.CommsPhone_8wekyb3d8bbwe",
+      "file": "Microsoft.CommsPhone/2018.721.507.1000/Microsoft.CommsPhone_2018.721.507.1000_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "55a9a16cc102fa3e5a6db84434bc7b7ceb8c019c0ac28bbbd10e6a7a8f73df4e",
+      "size": 12828815,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Comms.Apps.Calls_arm.appx",
+        "version": "3.43.20002.1000",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.14393.0",
+            "10.0.15254.0"
+          ],
+          [
+            "Windows.Universal",
+            "10.0.14393.0",
+            "10.0.17134.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.24123.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.Getstarted",
+      "version": "5.12.2691.2000",
+      "family": "Microsoft.Getstarted_8wekyb3d8bbwe",
+      "file": "Microsoft.Getstarted/5.12.2691.2000/Microsoft.Getstarted_5.12.2691.2000_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "0f41152c0564b0e0a672732ebfaa0cab5333ad3df45aaffed26d893b557e54bd",
+      "size": 10135405,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "GetStarted_5.12.2691.2000_ARM.appx",
+        "version": "5.12.2691.2000",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.10586.0",
+            "10.0.14393.0"
+          ],
+          [
+            "Windows.Team",
+            "10.0.14336.0",
+            "10.0.14336.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.10586.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.6",
+          "min_version": "1.6.24903.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Framework.1.6",
+          "min_version": "1.6.24903.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.24123.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.Messaging",
+      "version": "2018.124.655.1000",
+      "family": "Microsoft.Messaging_8wekyb3d8bbwe",
+      "file": "Microsoft.Messaging/2018.124.655.1000/Microsoft.Messaging_2018.124.655.1000_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "4d573c16d67f2f95154f250065a5f74ab6f6190584917d6e45fab96cf361cc52",
+      "size": 28537623,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Comms.Apps.Messaging_arm.appx",
+        "version": "3.37.23003.1000",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.14393.0",
+            "10.0.15063.0"
+          ],
+          [
+            "Windows.Universal",
+            "10.0.14393.0",
+            "10.0.15063.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.24123.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Framework.1.3",
+          "min_version": "1.3.24201.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.4",
+          "min_version": "1.4.24201.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "microsoft.microsoftskydrive",
+      "version": "17.30.3.0",
+      "family": "microsoft.microsoftskydrive_8wekyb3d8bbwe",
+      "file": "microsoft.microsoftskydrive/17.30.3.0/microsoft.microsoftskydrive_17.30.3.0_neutral_~_8wekyb3d8bbwe.AppxBundle",
+      "sha256": "c021d0db6bee06dc2fb049a36ec42c1b27e2b41a63f998499b47ce94df36db7e",
+      "size": 75549082,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Microsoft.OneDrive.App_17.30.3.0_ARM.appx",
+        "version": "17.30.3.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.14393.0",
+            "10.0.15063.0"
+          ],
+          [
+            "Windows.Xbox",
+            "10.0.14393.0",
+            "10.0.14393.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.6",
+          "min_version": "1.6.24903.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.6",
+          "min_version": "1.6.24903.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.24123.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.MicrosoftWallet",
+      "version": "2.3.17311.0",
+      "family": "Microsoft.MicrosoftWallet_8wekyb3d8bbwe",
+      "file": "Microsoft.MicrosoftWallet/2.3.17311.0/Microsoft.MicrosoftWallet_2.3.17311.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "17cc9e7d3cbbb4cd477ab7a4810cb897f45eb6745478c5826d271a4b22ba5b96",
+      "size": 9762479,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Microsoft.Phone.Wallet.WindowsPhone_2.3.17311.0_ARM.appx",
+        "version": "2.3.17311.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.14393.0",
+            "10.0.14393.0"
+          ]
+        ]
+      },
+      "other_app_archs": [],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.22929.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.120.00.Universal",
+          "min_version": "10.0.14393.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Framework.1.3",
+          "min_version": "1.3.24201.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.4",
+          "min_version": "1.4.24201.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.NET.Native.Framework.1.3",
+      "version": "1.3.24211.0",
+      "family": "Microsoft.NET.Native.Framework.1.3_8wekyb3d8bbwe",
+      "file": "Microsoft.NET.Native.Framework.1.3/1.3.24211.0/Microsoft.NET.Native.Framework.1.3_1.3.24211.0_arm__8wekyb3d8bbwe.appx",
+      "sha256": "f327dc7ebff5c3b1cc14e9082eef8603156084123e5bad40fd5346f8940effda",
+      "size": 2825812,
+      "arch": "arm",
+      "min_os": "10.0.10049.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.NET.Native.Framework.1.6",
+      "version": "1.6.27413.0",
+      "family": "Microsoft.NET.Native.Framework.1.6_8wekyb3d8bbwe",
+      "file": "Microsoft.NET.Native.Framework.1.6/1.6.27413.0/Microsoft.NET.Native.Framework.1.6_1.6.27413.0_arm__8wekyb3d8bbwe.appx",
+      "sha256": "01d63cc54443ac24b227abef7158ed22cfc8dd6900bedce866550974b7717b22",
+      "size": 2832390,
+      "arch": "arm",
+      "min_os": "10.0.10049.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.NET.Native.Framework.1.7",
+      "version": "1.7.27413.0",
+      "family": "Microsoft.NET.Native.Framework.1.7_8wekyb3d8bbwe",
+      "file": "Microsoft.NET.Native.Framework.1.7/1.7.27413.0/Microsoft.NET.Native.Framework.1.7_1.7.27413.0_arm__8wekyb3d8bbwe.appx",
+      "sha256": "16fe2bdb38647361844a6d0538444414920f7cbfffcea2993beb3886307ed82a",
+      "size": 2830576,
+      "arch": "arm",
+      "min_os": "10.0.10049.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.NET.Native.Runtime.1.3",
+      "version": "1.3.23901.0",
+      "family": "Microsoft.NET.Native.Runtime.1.3_8wekyb3d8bbwe",
+      "file": "Microsoft.NET.Native.Runtime.1.3/1.3.23901.0/Microsoft.NET.Native.Runtime.1.3_1.3.23901.0_arm__8wekyb3d8bbwe.Appx",
+      "sha256": "55ba122d4c976fd7e79fb8d9fcbab2ecdf773d396764f8796d88cecba34ca6c4",
+      "size": 214856,
+      "arch": "arm",
+      "min_os": "10.0.10049.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.NET.Native.Runtime.1.4",
+      "version": "1.4.24201.0",
+      "family": "Microsoft.NET.Native.Runtime.1.4_8wekyb3d8bbwe",
+      "file": "Microsoft.NET.Native.Runtime.1.4/1.4.24201.0/Microsoft.NET.Native.Runtime.1.4_1.4.24201.0_arm__8wekyb3d8bbwe.Appx",
+      "sha256": "a438d27d87c4bcf9cfb12d1bd2447359067adad0b76684dd269c2d4018a7c87d",
+      "size": 217286,
+      "arch": "arm",
+      "min_os": "10.0.10049.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.NET.Native.Runtime.1.6",
+      "version": "1.6.24903.0",
+      "family": "Microsoft.NET.Native.Runtime.1.6_8wekyb3d8bbwe",
+      "file": "Microsoft.NET.Native.Runtime.1.6/1.6.24903.0/Microsoft.NET.Native.Runtime.1.6_1.6.24903.0_arm__8wekyb3d8bbwe.Appx",
+      "sha256": "abb5e584a2dcbeb795c18a0672f4ffd73450fe5dfaf9574cccd3a7634ad92182",
+      "size": 217775,
+      "arch": "arm",
+      "min_os": "10.0.10049.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.NET.Native.Runtime.1.7",
+      "version": "1.7.27422.0",
+      "family": "Microsoft.NET.Native.Runtime.1.7_8wekyb3d8bbwe",
+      "file": "Microsoft.NET.Native.Runtime.1.7/1.7.27422.0/Microsoft.NET.Native.Runtime.1.7_1.7.27422.0_arm__8wekyb3d8bbwe.appx",
+      "sha256": "07320d590af4511be4999d829110c11dd742beba6c2f0a063555a45a1088ce8f",
+      "size": 216789,
+      "arch": "arm",
+      "min_os": "10.0.10049.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.Office.Excel",
+      "version": "16002.13801.20040.0",
+      "family": "Microsoft.Office.Excel_8wekyb3d8bbwe",
+      "file": "Microsoft.Office.Excel/16002.13801.20040.0/Microsoft.Office.Excel_16002.13801.20040.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "85cf05ee9d5d68241e945a40a7a3fa8d4ec98c8a0d802a434f0e3d93332f2fa8",
+      "size": 182397279,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "ExcelUAP_arm.appx",
+        "version": "16002.13801.20040.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.15063.0",
+            "10.0.18362.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.27810.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store RP via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.Office.PowerPoint",
+      "version": "16002.13801.20040.0",
+      "family": "Microsoft.Office.PowerPoint_8wekyb3d8bbwe",
+      "file": "Microsoft.Office.PowerPoint/16002.13801.20040.0/Microsoft.Office.PowerPoint_16002.13801.20040.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "f141ea1a50ae23639f995fca47a996d8c60a1bbf80ee6a374541fce92a5159c8",
+      "size": 169151206,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "pptUAP_arm.appx",
+        "version": "16002.13801.20040.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.15063.0",
+            "10.0.18362.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.27810.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store RP via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.Office.Word",
+      "version": "16002.13801.20040.0",
+      "family": "Microsoft.Office.Word_8wekyb3d8bbwe",
+      "file": "Microsoft.Office.Word/16002.13801.20040.0/Microsoft.Office.Word_16002.13801.20040.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "839579626550aff5595d6d5309698b4f9805d001e8f31889196f1c8f8c5396f2",
+      "size": 181180356,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "WordUAP_arm.appx",
+        "version": "16002.13801.20040.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.15063.0",
+            "10.0.18362.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.27810.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store RP via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.People",
+      "version": "2017.719.2153.2000",
+      "family": "Microsoft.People_8wekyb3d8bbwe",
+      "file": "Microsoft.People/2017.719.2153.2000/Microsoft.People_2017.719.2153.2000_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "d0860c5868f84d38502bf3abdf18ce68c6a28aa135f9f337e3c1d6ed16dd7c06",
+      "size": 14662101,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "PeopleApp_arm.appx",
+        "version": "10.2.2001.2000",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.14393.0",
+            "10.0.15003.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x86"
+      ],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.24123.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Framework.1.3",
+          "min_version": "1.3.24201.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.4",
+          "min_version": "1.4.24201.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.VCLibs.120.00.Universal",
+      "version": "12.0.30501.0",
+      "family": "Microsoft.VCLibs.120.00.Universal_8wekyb3d8bbwe",
+      "file": "Microsoft.VCLibs.120.00.Universal/12.0.30501.0/Microsoft.VCLibs.120.00.Universal_12.0.30501.0_arm__8wekyb3d8bbwe.Appx",
+      "sha256": "732b7d6c51f198133db30856fb645dfc5b94a36228fd63ca51795a44cd94b1e7",
+      "size": 813953,
+      "arch": "arm",
+      "min_os": "10.0.10042.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.VCLibs.140.00",
+      "version": "14.0.33519.0",
+      "family": "Microsoft.VCLibs.140.00_8wekyb3d8bbwe",
+      "file": "Microsoft.VCLibs.140.00/14.0.33519.0/Microsoft.VCLibs.140.00_14.0.33519.0_arm__8wekyb3d8bbwe.appx",
+      "sha256": "2c422523ff693689a84c109585cfa444143ac3b6b7a5cadf4858afc6a3cb750f",
+      "size": 835614,
+      "arch": "arm",
+      "min_os": "10.0.10042.0",
+      "depends": [],
+      "kind": "framework",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.Windows.Photos",
+      "version": "2017.531.10022.2000",
+      "family": "Microsoft.Windows.Photos_8wekyb3d8bbwe",
+      "file": "Microsoft.Windows.Photos/2017.531.10022.2000/Microsoft.Windows.Photos_2017.531.10022.2000_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "3874475be21d3766cb545a5fb95f005e8009322dae2ee6a9db67e7fbf400e813",
+      "size": 22346747,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "AppStubCS.WindowsPhone_17.531.10022.2000_ARM_Ship.appx",
+        "version": "17.531.10022.2000",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.10581.0",
+            "10.0.14312.0"
+          ]
+        ]
+      },
+      "other_app_archs": [],
+      "min_os": "10.0.10581.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.23816.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Framework.1.3",
+          "min_version": "1.3.23901.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.3",
+          "min_version": "1.3.23901.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.WindowsCalculator",
+      "version": "2019.430.2124.0",
+      "family": "Microsoft.WindowsCalculator_8wekyb3d8bbwe",
+      "file": "Microsoft.WindowsCalculator/2019.430.2124.0/Microsoft.WindowsCalculator_2019.430.2124.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "14a269d53e9875e3665e9dc0f40752aa79fe16a7b2be16590ec98f9934368a6e",
+      "size": 5310398,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Calculator_10.1705.21204.0_ARM.appx",
+        "version": "10.1705.21204.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.10586.0",
+            "10.0.15063.0"
+          ],
+          [
+            "Windows.Universal",
+            "10.0.10586.0",
+            "10.0.14393.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.10586.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.26706.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "microsoft.windowscommunicationsapps",
+      "version": "16006.11001.20116.0",
+      "family": "microsoft.windowscommunicationsapps_8wekyb3d8bbwe",
+      "file": "microsoft.windowscommunicationsapps/16006.11001.20116.0/microsoft.windowscommunicationsapps_16006.11001.20116.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "e8f91738ad397f35b06e6f96ac6c9bed24cf256829e3c7f1f795dad01bd58af6",
+      "size": 205138349,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "outlookuap_arm.appx",
+        "version": "16006.11001.20116.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.14393.0",
+            "10.0.16190.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x86"
+      ],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.22810.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.WindowsFeedbackHub",
+      "version": "2018.425.657.0",
+      "family": "Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe",
+      "file": "Microsoft.WindowsFeedbackHub/2018.425.657.0/Microsoft.WindowsFeedbackHub_2018.425.657.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "31664ad97eb81aab2ffc8b7ab94dbf1a7c75231e196388c28a249b38372e43a7",
+      "size": 39428021,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "PilotsHubApp.Windows_1.1712.1141.0_ARM.appx",
+        "version": "1.1712.1141.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.14393.0",
+            "10.0.16299.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.6",
+          "min_version": "1.6.24903.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.6",
+          "min_version": "1.6.24903.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.25426.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.WindowsMaps",
+      "version": "2018.1018.1823.0",
+      "family": "Microsoft.WindowsMaps_8wekyb3d8bbwe",
+      "file": "Microsoft.WindowsMaps/2018.1018.1823.0/Microsoft.WindowsMaps_2018.1018.1823.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "c68fe20643653b986f4ada896df75ce89db92cfa48103813fbc479c22f888f20",
+      "size": 23755635,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Maps_arm.appx",
+        "version": "5.1808.2912.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.15063.0",
+            "10.0.17133.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.25426.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.WindowsSoundRecorder",
+      "version": "2017.606.5.2000",
+      "family": "Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe",
+      "file": "Microsoft.WindowsSoundRecorder/2017.606.5.2000/Microsoft.WindowsSoundRecorder_2017.606.5.2000_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "8d7fec496101aa6fb83efddff622a89a9b14e56134ef2222a88a0d4e85050996",
+      "size": 6427296,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "SoundRecorder_10.1706.1564.2000_ARM.appx",
+        "version": "10.1706.1564.2000",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.15063.0",
+            "10.0.15063.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.15063.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.24123.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.WindowsStore",
+      "version": "11811.1001.2713.0",
+      "family": "Microsoft.WindowsStore_8wekyb3d8bbwe",
+      "file": "Microsoft.WindowsStore/11811.1001.2713.0/Microsoft.WindowsStore_11811.1001.2713.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "00cde8c763459ba629f1b406787ad68802c91c4b9c433e712f645ec56de93874",
+      "size": 51454088,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "WinStore_11811.1001.27.0_ARM.appx",
+        "version": "11811.1001.27.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.14393.0",
+            "10.0.17749.0"
+          ],
+          [
+            "Windows.Holographic",
+            "10.0.14393.0",
+            "10.0.14393.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.24123.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.XboxApp",
+      "version": "48.54.25001.0",
+      "family": "Microsoft.XboxApp_8wekyb3d8bbwe",
+      "file": "Microsoft.XboxApp/48.54.25001.0/Microsoft.XboxApp_48.54.25001.0_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "7306a1b70d1e7bbe7f9a6e3ffef0616fa6f9a86061fad6c9882e36f56c13d48c",
+      "size": 57067075,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "XboxApp_48.54.25001.0_ARM.appx",
+        "version": "48.54.25001.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.10586.0",
+            "10.0.16299.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.10586.0",
+      "depends": [
+        {
+          "name": "Microsoft.NET.Native.Framework.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.7",
+          "min_version": "1.7.25531.0"
+        },
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.26706.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.XboxIdentityProvider",
+      "version": "2017.523.613.1000",
+      "family": "Microsoft.XboxIdentityProvider_8wekyb3d8bbwe",
+      "file": "Microsoft.XboxIdentityProvider/2017.523.613.1000/Microsoft.XboxIdentityProvider_2017.523.613.1000_neutral_~_8wekyb3d8bbwe.appxbundle",
+      "sha256": "2f691eaa952c3b224ba87c6c98baf6f3320478aa00d76574bad717cb145c4548",
+      "size": 6260570,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "XboxIdp_11.29.23003.1000_ARM.appx",
+        "version": "11.29.23003.1000",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Universal",
+            "10.0.14316.0",
+            "10.0.14316.0"
+          ]
+        ]
+      },
+      "other_app_archs": [
+        "x64",
+        "x86"
+      ],
+      "min_os": "10.0.14316.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.23816.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Framework.1.3",
+          "min_version": "1.3.23901.0"
+        },
+        {
+          "name": "Microsoft.NET.Native.Runtime.1.3",
+          "min_version": "1.3.23901.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.ZuneMusic",
+      "version": "2019.18052.11112.0",
+      "family": "Microsoft.ZuneMusic_8wekyb3d8bbwe",
+      "file": "Microsoft.ZuneMusic/2019.18052.11112.0/Microsoft.ZuneMusic_2019.18052.11112.0_neutral_~_8wekyb3d8bbwe.AppxBundle",
+      "sha256": "c4bb61e5c9a2967d9afa6b6d829cd9b42392118e0560590ccbae9384b072bfda",
+      "size": 18728972,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Music_Mobile_Production_arm.appx",
+        "version": "10.18052.11112.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.14393.0",
+            "10.0.17035.0"
+          ]
+        ]
+      },
+      "other_app_archs": [],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.0.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    },
+    {
+      "name": "Microsoft.ZuneVideo",
+      "version": "2019.18052.10712.0",
+      "family": "Microsoft.ZuneVideo_8wekyb3d8bbwe",
+      "file": "Microsoft.ZuneVideo/2019.18052.10712.0/Microsoft.ZuneVideo_2019.18052.10712.0_neutral_~_8wekyb3d8bbwe.AppxBundle",
+      "sha256": "291f1195adab0dc2fa6d92ede9f527c9f4ab680ba046d747b085a90fe878a4aa",
+      "size": 19066263,
+      "arch": "neutral",
+      "bundle": true,
+      "app_package": {
+        "file": "Video_Mobile_Production_arm.appx",
+        "version": "10.18052.10712.0",
+        "arch": "arm",
+        "families": [
+          [
+            "Windows.Mobile",
+            "10.0.14393.0",
+            "10.0.17035.0"
+          ]
+        ]
+      },
+      "other_app_archs": [],
+      "min_os": "10.0.14393.0",
+      "depends": [
+        {
+          "name": "Microsoft.VCLibs.140.00",
+          "min_version": "14.0.0.0"
+        }
+      ],
+      "kind": "app",
+      "source": "Store Retail via store.rg-adguard.net, 2026-12-13",
+      "tested": false
+    }
+  ]
 }

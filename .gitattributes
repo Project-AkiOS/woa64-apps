@@ -1,0 +1,6 @@
+*.appx binary
+*.appxbundle binary
+*.msix binary
+*.msixbundle binary
+*.eappx binary
+*.xml text eol=lf
